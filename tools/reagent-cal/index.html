@@ -298,6 +298,19 @@
     .row label { width: 100%; }
   }
 </style>
+<style>
+#km-support{box-sizing:border-box;max-width:740px;margin:0 auto;font:14px/1.65 system-ui,sans-serif;text-align:center;color:#415464}
+#km-support [hidden]{display:none!important}
+#km-support aside,#km-support details[open]{box-sizing:border-box;padding:16px 38px 16px 18px;margin:12px 0;background:#f1f7f6;color:#234845;border:1px solid #c9dfda;border-radius:14px;text-align:left;position:relative}
+#km-support p{font:inherit;color:inherit;margin:5px 0 10px}
+#km-support a,#km-support button{display:inline-block;width:auto;height:auto;font:600 13px/1.6 system-ui,sans-serif;padding:7px 11px;border:0;border-radius:9px;background:#e4f1ef;color:#175851;text-decoration:none;cursor:pointer;margin:3px 0}
+#km-support aside a:first-of-type,#km-support a:hover{background:#20655d;color:white}
+#km-support aside button{position:absolute;right:3px;top:0;font-size:20px;background:transparent;color:#234845}
+#km-support summary{cursor:pointer;font-size:12px}
+#km-support .km-links,#km-support details{padding:14px 6px;font-size:13px;background:#fff;color:#415464;border-radius:10px}
+#km-support:has(aside:not([hidden])) .km-links{display:none}
+@media print{#km-support{display:none!important}}
+</style>
 </head>
 <body>
   <header class="pageheader">
@@ -905,5 +918,18 @@
   window.addEventListener('resize', syncHeaderHeight);
 })();
 </script>
+<div id="km-support" data-page="reagent-cal">
+<aside role="status" hidden>
+<button type="button" aria-label="閉じる / Close">×</button>
+<strong>実験準備の時間を短縮できましたか？</strong>
+<p>コーヒー1杯分のご支援が、研究ツールの開発や改善の励みになります。<br>If Labrixa saved you time, a coffee helps me build more free tools.</p>
+<a href="https://ko-fi.com/R5R01LNAG4" target="_blank" rel="noopener noreferrer">☕ Ko-fi</a> <a href="https://www.buymeacoffee.com/takeshikamel" target="_blank" rel="noopener noreferrer">Buy Me a Coffee</a></aside>
+<div class="km-links">Labrixaを応援する / Support Labrixa　<a href="https://ko-fi.com/R5R01LNAG4" target="_blank" rel="noopener noreferrer">☕ Ko-fi</a> <a href="https://www.buymeacoffee.com/takeshikamel" target="_blank" rel="noopener noreferrer">Buy Me a Coffee</a></div>
+<details hidden><summary>アクセス解析 / Analytics</summary>
+Google Analytics のCookieで閲覧・操作回数を集計します。入力値や計算結果は送りません。設定はいつでも変更できます。<br>
+Optional Google Analytics cookies count visits and actions. No input values or results are sent.<br>
+<button type="button" data-choice="yes">許可 / Allow</button> <button type="button" data-choice="no">拒否 / Decline</button></details>
+</div>
+<script src="../../support.js?v=1"></script>
 </body>
 </html>
