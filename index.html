@@ -197,6 +197,7 @@
 #km-support .km-links,#km-support details{padding:14px 6px;font-size:13px;background:#fff;color:#415464;border-radius:10px}
 #km-support:has(aside:not([hidden])) .km-links{display:none}
 @media print{#km-support{display:none!important}}
+#km-support button[hidden],#km-analytics button[hidden]{display:none!important}
 </style>
 </head>
 <body>
@@ -356,11 +357,12 @@
 <div id="km-support" data-page="home">
 
 
-<details hidden><summary>アクセス解析 / Analytics</summary>
-Google Analytics のCookieで閲覧・操作回数を集計します。入力値や計算結果は送りません。設定はいつでも変更できます。<br>
-Optional Google Analytics cookies count visits and actions. No input values or results are sent.<br>
-<button type="button" data-choice="yes">許可 / Allow</button> <button type="button" data-choice="no">拒否 / Decline</button></details>
+<details hidden><summary>アクセス解析 / Microsoft Clarity</summary>
+サイトの改善のため、Microsoft Clarityでクリックやスクロールなどの操作を記録し、ヒートマップとセッション再生に利用します。ClarityのCookieは使用しません。設定はこのブラウザで両サイトに適用されます。変更するとページを再読み込みします。<br>
+Microsoft Clarity records interactions for heatmaps and session replay without Clarity cookies. This setting applies to both sites in this browser. Changes reload the page.<br>
+<a href="https://privacy.microsoft.com/ja-jp/privacystatement" target="_blank" rel="noopener noreferrer">Microsoft プライバシー声明</a><br>
+<button type="button" data-choice="yes">解析を再開 / Enable</button> <button type="button" data-choice="no">解析を停止 / Disable</button></details>
 </div>
-<script src="support.js?v=1"></script>
+<script src="support.js?v=3"></script>
 </body>
 </html>
