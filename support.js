@@ -9,7 +9,7 @@
   const read = key => { try { return localStorage.getItem('km:' + key); } catch { return null; } };
   const write = (key, value) => { try { localStorage.setItem('km:' + key, value); } catch {} };
   const quiet = diary ? 'quiet-diary' : 'quiet-tools';
-  const id = ''; // GA4 measurement ID. Keep empty until a stream is configured.
+  const id = 'G-TF2NMPBWGM';
   let active = false;
   function tag() { window.dataLayer.push(arguments); }
   function track(name, extra = {}) {
